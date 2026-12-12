@@ -20,6 +20,7 @@ Former Vice Chair of the IEEE NUTECH Student Branch (2025). Embedded Systems & I
 - **[Embedded Systems — Proteus Designs](https://github.com/talhafaisal92nutech/embedded-systems-proteus)** — ESP32 and ESP32-S3 mini drone boards, ESP32-CAM with TFT display, motor driver, frequency meter, PCB power supply and more.
 - **[IEEE Management System](https://github.com/talhafaisal92nutech/ieee-management-system)** ([live](https://talhafaisal92.pythonanywhere.com)) — Flask web app for running our IEEE student branch: role logins, events, records, treasurer, PDF reports.
 - **[POS System](https://github.com/talhafaisal92nutech/pos-system)** ([live](https://talhafaisal92nutech.github.io/pos-system/)) — desktop point-of-sale app with stock, returns, wholesale prices, hold/retrieve bills and receipts.
+- **[PharmaTrace](https://github.com/talhafaisal92nutech/-Pharmatrace)** ([live](https://talhafaisal92nutech.github.io/-Pharmatrace/)) — pharmaceutical batch traceability and recall management, with a pharmacy sale counter that blocks recalled or expired batches.
 - **[AI Vision to Arduino](https://github.com/talhafaisal92nutech/ai-vision-arduino)** — webcam emotion and object detection (DeepFace, YOLOv8) shown live on an Arduino LCD/OLED.
 - **PSX stock forecasting (CEP)** — SMA vs LSTM closing-price forecasting on Pakistan Stock Exchange data, with walk-forward testing and an honest trading-rule comparison.
 - **Raspberry Pi AI Camera System** — on-device vision with a Raspberry Pi camera.
