@@ -18,8 +18,8 @@ Vice Chair, IEEE NUTECH Student Branch. Embedded Systems & Industrial Automation
 - **[Smart Disease Prediction](https://github.com/talhafaisal92nutech/smart-disease-prediction)** — diabetes and heart disease prediction with SHAP explanations, Streamlit app included (Data Warehousing & Mining CEP).
 - **[Gesture Control Car](https://github.com/talhafaisal92nutech/gesture-control-car)** — drive a robot car by tilting your hand: ESP32 + MPU6050 transmitter, ESP-NOW, L298N motor driver.
 - **[Embedded Systems — Proteus Designs](https://github.com/talhafaisal92nutech/embedded-systems-proteus)** — ESP32 and ESP32-S3 mini drone boards, ESP32-CAM with TFT display, motor driver, frequency meter, PCB power supply and more.
-- **[IEEE Management System](https://github.com/talhafaisal92nutech/ieee-management-system)** — Flask web app for running our IEEE student branch: role logins, events, records, treasurer, PDF reports.
-- **[POS System](https://github.com/talhafaisal92nutech/pos-system)** — desktop point-of-sale app with stock, returns, wholesale prices, hold/retrieve bills and receipts.
+- **[IEEE Management System](https://github.com/talhafaisal92nutech/ieee-management-system)** ([live](https://talhafaisal92.pythonanywhere.com)) — Flask web app for running our IEEE student branch: role logins, events, records, treasurer, PDF reports.
+- **[POS System](https://github.com/talhafaisal92nutech/pos-system)** ([live](https://talhafaisal92nutech.github.io/pos-system/)) — desktop point-of-sale app with stock, returns, wholesale prices, hold/retrieve bills and receipts.
 - **[AI Vision to Arduino](https://github.com/talhafaisal92nutech/ai-vision-arduino)** — webcam emotion and object detection (DeepFace, YOLOv8) shown live on an Arduino LCD/OLED.
 - **PSX stock forecasting (CEP)** — SMA vs LSTM closing-price forecasting on Pakistan Stock Exchange data, with walk-forward testing and an honest trading-rule comparison.
 - **Raspberry Pi AI Camera System** — on-device vision with a Raspberry Pi camera.
