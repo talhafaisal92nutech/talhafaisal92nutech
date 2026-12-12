@@ -2,7 +2,7 @@
 
 Computer Engineering student at NUTECH, Islamabad (7th semester). I build things across embedded systems, AI/ML, cloud and the web — and I am putting them here one project at a time.
 
-Vice Chair, IEEE NUTECH Student Branch. Embedded Systems & Industrial Automation intern at Robionix Technologies (Jul–Sep 2026).
+Former Vice Chair of the IEEE NUTECH Student Branch (2025). Embedded Systems & Industrial Automation intern at Robionix Technologies (Jul–Sep 2026).
 
 ## What I work with
 
