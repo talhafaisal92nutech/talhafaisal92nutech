@@ -15,12 +15,16 @@ Vice Chair, IEEE NUTECH Student Branch. Embedded Systems & Industrial Automation
 ## Projects
 
 - **[Deadlines Tracker](https://github.com/talhafaisal92nutech/Deadlines-Tracker)** — a tracker for deadlines, dues and tasks. Attach a calendar or sheet file and everything shows up. Plain HTML/CSS/JS, no build step. [Live site](https://talhafaisal92nutech.github.io/Deadlines-Tracker/)
+- **[Smart Disease Prediction](https://github.com/talhafaisal92nutech/smart-disease-prediction)** — diabetes and heart disease prediction with SHAP explanations, Streamlit app included (Data Warehousing & Mining CEP).
+- **[Gesture Control Car](https://github.com/talhafaisal92nutech/gesture-control-car)** — drive a robot car by tilting your hand: ESP32 + MPU6050 transmitter, ESP-NOW, L298N motor driver.
+- **[Embedded Systems — Proteus Designs](https://github.com/talhafaisal92nutech/embedded-systems-proteus)** — ESP32 and ESP32-S3 mini drone boards, ESP32-CAM with TFT display, motor driver, frequency meter, PCB power supply and more.
+- **[IEEE Management System](https://github.com/talhafaisal92nutech/ieee-management-system)** — Flask web app for running our IEEE student branch: role logins, events, records, treasurer, PDF reports.
+- **[POS System](https://github.com/talhafaisal92nutech/pos-system)** — desktop point-of-sale app with stock, returns, wholesale prices, hold/retrieve bills and receipts.
+- **[AI Vision to Arduino](https://github.com/talhafaisal92nutech/ai-vision-arduino)** — webcam emotion and object detection (DeepFace, YOLOv8) shown live on an Arduino LCD/OLED.
 - **PSX stock forecasting (CEP)** — SMA vs LSTM closing-price forecasting on Pakistan Stock Exchange data, with walk-forward testing and an honest trading-rule comparison.
-- **Gesture Control Car** — hand-gesture controlled robot car.
 - **Raspberry Pi AI Camera System** — on-device vision with a Raspberry Pi camera.
 - **MIPS processor in Verilog** — a working MIPS datapath designed and simulated in Verilog.
 - **Self-stabilizing platform** — sensor-driven stabilization with microcontrollers.
-- **Smart Disease Prediction System** — ML-based disease prediction from symptoms.
 
 More projects are on the way — web, AI/ML, cloud, embedded and circuit design.
 
